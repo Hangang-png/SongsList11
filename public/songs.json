@@ -1,19 +1,19 @@
 [
-  { "title":"爱的世界只有你.mp3","url": "public/mp3/爱的世界只有你.mp3","type": "audio"},
-  { "title":"痴情伤悲.mp3","url": "public/mp3/痴情伤悲.mp3" ,"type": "audio"},
-  { "title":"蝶在飞.mp3","url": "public/mp3/蝶在飞.mp3" ,"type": "audio"},
-  { "title":"回忆.mp3","url": "public/mp3/回忆.mp3" ,"type": "audio"},
-  { "title":"解读人生.mp3","url": "public/mp3/解读人生.mp3" ,"type": "audio"},
+  { "title":"爸妈.mp3","url": "public/mp3/爸妈.mp3","type": "audio"},
+  { "title":"痴情犯的罪.mp3","url": "public/mp3/痴情犯的罪.mp3" ,"type": "audio"},
+  { "title":"催泪的神曲.mp3","url": "public/mp3/催泪的神曲.mp3" ,"type": "audio"},
+  { "title":"错误的恋曲.mp3","url": "public/mp3/错误的恋曲.mp3" ,"type": "audio"},
+  { "title":"来生再把你拥有.mp3","url": "public/mp3/来生再把你拥有.mp3" ,"type": "audio"},
 
-  { "title":"来人间.mp3","url": "public/mp3/来人间.mp3" ,"type": "audio"},
-  { "title":"梦想.mp3","url": "public/mp3/梦想.mp3" ,"type": "audio"},
-  { "title":"千万里.mp3","url": "public/mp3/千万里.mp3" ,"type": "audio"},
-  { "title":"情缘.mp3","url": "public/mp3/情缘.mp3" ,"type": "audio"},
-  { "title":"秋叶.mp3","url": "public/mp3/秋叶.mp3" ,"type": "audio"},
+  { "title":"梨花飞情人泪.mp3","url": "public/mp3/梨花飞情人泪.mp3" ,"type": "audio"},
+  { "title":"马背上的思念.mp3","url": "public/mp3/马背上的思念.mp3" ,"type": "audio"},
+  { "title":"你不来我不老.mp3","url": "public/mp3/你不来我不老.mp3" ,"type": "audio"},
+  { "title":"青梅悠悠.mp3","url": "public/mp3/青梅悠悠.mp3" ,"type": "audio"},
+  { "title":"三月杨柳.mp3","url": "public/mp3/三月杨柳.mp3" ,"type": "audio"},
 
-  { "title":"晚风.mp3","url": "public/mp3/晚风.mp3" ,"type": "audio"},
-  { "title":"相守.mp3","url": "public/mp3/相守.mp3" ,"type": "audio"},
-  { "title":"想你好苦.mp3","url": "public/mp3/想你好苦.mp3" ,"type": "audio"},
-  { "title":"又是秋.mp3","url": "public/mp3/又是秋.mp3" ,"type": "audio"},
-  { "title":"最后的问候.mp3","url": "public/mp3/最后的问候.mp3" ,"type": "audio"}
+  { "title":"散落成殇.mp3","url": "public/mp3/散落成殇.mp3" ,"type": "audio"},
+  { "title":"想你的心好苦.mp3","url": "public/mp3/想你的心好苦.mp3" ,"type": "audio"},
+  { "title":"一生的思念.mp3","url": "public/mp3/一生的思念.mp3" ,"type": "audio"},
+  { "title":"月亮变了我不变.mp3","url": "public/mp3/月亮变了我不变.mp3" ,"type": "audio"},
+  { "title":"摘一颗星辰.mp3","url": "public/mp3/摘一颗星辰.mp3" ,"type": "audio"}
 ]
